@@ -1,3 +1,57 @@
+# Todo App Assignment
+This Project is a single page React application designed to add, delete, filter and edit the todo tasks.
+
+## Features Overview
+- Enhanced Todo apps with filters and persistence
+- Form handling with validation and passowrd toggle
+- Dynamic multi-input progerss bar
+- Persistent countdown timer with pause/resume
+- Live search with real time highlighting
+- LocalStorage persistence across refreshes
+
+## Tech Stack
+- **React**
+- **Vite**
+- **Tailwind CSS**
+
+# Project Setup
+
+## Install Dependencies
+  npm install
+
+## Start Development Server
+  npm run dev
+
+# Tasks Explanation
+
+## Enhanced Todo App
+- Add, complete and filter tasks
+- Task properties: id, text, completed, priority
+- Filters: **All**, **Active**, **Completed**
+- Persistent storage using useEffect+LocalStorage
+
+## Form Handling and Validation
+- Controlled form inputs
+- Inline validation with error messages
+- Email validation using Regex
+- Password visibility tool
+
+## Dynamic Multi-Input Progress Bar
+- Multi Inputs controlling individual progress bars
+- Main progress bar calculated from sub-inputs
+- Dynamic color changes based on value
+
+## Advance Countdown Timer
+- Start, pause, resume and reset functionality
+- Millisecond precision using setInterval
+- Timer state persisted LocalStorage
+
+## LIve Search with Highlighting
+- Real-time search filtering
+- Case-insensitive matching
+- Highlight matched text in results
+- Display total reset count
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
