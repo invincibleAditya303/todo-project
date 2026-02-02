@@ -14,43 +14,43 @@ This Project is a single page React application designed to add, delete, filter 
 - **Vite**
 - **Tailwind CSS**
 
-# Project Setup
+## Project Setup
 
-## Install Dependencies
-  npm install
+  ### Install Dependencies
+    npm install
+  
+  ### Start Development Server
+    npm run dev
 
-## Start Development Server
-  npm run dev
+## Tasks Explanation
 
-# Tasks Explanation
-
-## Enhanced Todo App
-- Add, complete and filter tasks
-- Task properties: id, text, completed, priority
-- Filters: **All**, **Active**, **Completed**
-- Persistent storage using useEffect+LocalStorage
-
-## Form Handling and Validation
-- Controlled form inputs
-- Inline validation with error messages
-- Email validation using Regex
-- Password visibility tool
-
-## Dynamic Multi-Input Progress Bar
-- Multi Inputs controlling individual progress bars
-- Main progress bar calculated from sub-inputs
-- Dynamic color changes based on value
-
-## Advance Countdown Timer
-- Start, pause, resume and reset functionality
-- Millisecond precision using setInterval
-- Timer state persisted LocalStorage
-
-## LIve Search with Highlighting
-- Real-time search filtering
-- Case-insensitive matching
-- Highlight matched text in results
-- Display total reset count
+  ### Enhanced Todo App
+  - Add, complete and filter tasks
+  - Task properties: id, text, completed, priority
+  - Filters: **All**, **Active**, **Completed**
+  - Persistent storage using useEffect+LocalStorage
+  
+  ### Form Handling and Validation
+  - Controlled form inputs
+  - Inline validation with error messages
+  - Email validation using Regex
+  - Password visibility tool
+  
+  ### Dynamic Multi-Input Progress Bar
+  - Multi Inputs controlling individual progress bars
+  - Main progress bar calculated from sub-inputs
+  - Dynamic color changes based on value
+  
+  ### Advance Countdown Timer
+  - Start, pause, resume and reset functionality
+  - Millisecond precision using setInterval
+  - Timer state persisted LocalStorage
+  
+  ### LIve Search with Highlighting
+  - Real-time search filtering
+  - Case-insensitive matching
+  - Highlight matched text in results
+  - Display total reset count
 
 # React + Vite
 
