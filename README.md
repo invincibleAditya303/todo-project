@@ -14,6 +14,16 @@ This Project is a single page React application designed to add, delete, filter 
 - **Vite**
 - **Tailwind CSS**
 
+## Prerequesites
+  Make sure you ahve following installed:
+   - **Node.js** v18.x or higher
+   - **npm** or **yarn**
+     
+  check versions:
+    ```bash
+    node -v
+    npm -v
+
 ## Project Setup
 
   ### Install Dependencies
